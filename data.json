@@ -1,0 +1,25 @@
+{
+  "projects": [
+    {
+      "title": "E-Commerce Flower",
+      "description": "Website toko bunga modern",
+      "image": "images/olimpiade.jpg"
+    },
+    {
+      "title": "Dashboard Admin",
+      "description": "Dashboard modern dengan CRUD",
+      "image": "images/project2.jpg"
+    }
+  ],
+  "certificates": [
+    { "title": "Memulai Dasar Pemograman untuk Menjadi Pengembang Software", "description": "Dicoding", "image": "images/sertifikat diva ayu 1.jpg", "file": "certificates/sertifikat diva ayu 1.pdf" },
+    { "title": "Pengenalan ke Logika (Programming Logic 101)", "description": "Dicoding", "image": "images/sertifikat diva ayu 2.jpg", "file": "certificates/sertifikat diva ayu 2.pdf" },
+    { "title": "Belajar Dasar Cloud dan Gen AI di AWS", "description": "Dicoding", "image": "images/sertifikat diva ayu 3.jpg", "file": "certificates/sertifikat diva ayu 3.pdf" },
+    { "title": "Belajar Dasar Pemograman Web", "description": "Dicoding", "image": "images/sertifikat diva ayu 4.jpg", "file": "certificates/sertifikat diva ayu 4.pdf" },
+    { "title": "Belajar Dasar Pemograman Javascript", "description": "Dicoding", "image": "images/sertifikat diva ayu 5.jpg", "file": "certificates/sertifikat diva ayu 5.pdf" },
+    { "title": "Belajar Membuat Front-End Web untuk Pemula", "description": "Dicoding", "image": "images/sertifikat diva ayu 6.jpg", "file": "certificates/sertifikat diva ayu 6.pdf" },
+    { "title": "Belajar Back-End Pemula dengan Javascript", "description": "Dicoding", "image": "images/sertifikat diva ayu 7.jpg", "file": "certificates/sertifikat diva ayu 7.pdf" },
+    { "title": "Membuat Aplikasi Web dengan React", "description": "Dicoding", "image": "images/sertifikat diva ayu 8.jpg", "file": "certificates/sertifikat diva ayu 8.pdf" },
+    { "title": "Introduction to Financial Litercy", "description": "Dicoding", "image": "images/sertifikat diva ayu 9.jpg", "file": "certificates/sertifikat diva ayu 9.pdf" }
+  ]
+}
