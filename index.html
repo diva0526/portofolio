@@ -35,10 +35,11 @@ body { font-family: 'Inter', sans-serif; }
   <nav class="max-w-6xl mx-auto flex justify-between items-center p-4">
     <h1 class="font-bold">Diva</h1>
     <ul class="flex gap-6 text-sm">
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#certificates">Certificates</a></li>
-      <li><a href="#contact">Contact</a></li>
+  <li><a href="#about" class="nav-link">About</a></li>
+  <li><a href="#skills" class="nav-link">Skills</a></li>
+  <li><a href="#projects" class="nav-link">Projects</a></li>
+  <li><a href="#certificates" class="nav-link">Certificates</a></li>
+  <li><a href="#contact" class="nav-link">Contact</a></li>
     </ul>
   </nav>
 </header>
@@ -53,20 +54,143 @@ body { font-family: 'Inter', sans-serif; }
   </h1>
 
   <p class="text-gray-400 mb-6 relative z-10">
-    UI/UX Designer & Web Developer
+    XI PPLG-2<br>SMKN 1 Ciomas
   </p>
 
-  <a href="#projects" class="bg-primary px-6 py-3 rounded-full hover:scale-105 transition relative z-10">
+  <div class="flex gap-4 relative z-10">
+
+  <!-- VIEW PROJECT -->
+  <a href="#projects"
+     class="bg-primary px-6 py-3 rounded-full hover:scale-105 transition">
     View My Work
   </a>
+
+  <!-- CV BUTTON -->
+  <button onclick="openPDF('cv/CV Diva Ayu.pdf')"
+          class="cv-hero-btn">
+    View CV
+  </button>
+
+</div>
 </section>
 
 <!-- ABOUT -->
-<section id="about" class="py-20 text-center fade">
-  <h2 class="text-2xl font-bold mb-4">About Me</h2>
-  <p class="text-gray-400 max-w-xl mx-auto">
-    Saya UI/UX Designer & Web Developer yang fokus pada desain clean, modern, dan user-friendly.
-  </p>
+<section id="about" class="py-20 fade">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+    <!-- FOTO -->
+    <div class="about-img">
+      <img src="images/profile.jpg" alt="Diva">
+    </div>
+
+    <!-- TEXT -->
+    <div class="about-content">
+      <h2 class="text-3xl font-bold mb-4">About Me</h2>
+
+      <p class="text-gray-400 mb-4 leading-relaxed">
+        I am a student at SMKN 1 Ciomas majoring in Software and Game Development (PPLG),
+        with a strong interest in UI/UX Design and Web Development.
+      </p>
+
+      <p class="text-gray-400 mb-6 leading-relaxed">
+        I am currently growing as a UI/UX Designer and Junior Web Developer,
+        focused on creating modern, interactive, and user-friendly websites.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-20 fade">
+  <h2 class="text-2xl font-bold text-center mb-8">Skills</h2>
+
+  <!-- FILTER -->
+  <div class="flex justify-center gap-3 flex-wrap mb-10">
+    <button class="skill-btn active" data-filter="all">All</button>
+    <button class="skill-btn" data-filter="hard">Hard</button>
+    <button class="skill-btn" data-filter="soft">Soft</button>
+    <button class="skill-btn" data-filter="tools">Tools</button>
+    <button class="skill-btn" data-filter="language">Language</button>
+  </div>
+
+  <!-- CARD -->
+  <div id="skill-list" class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 px-6 max-w-5xl mx-auto">
+
+    <!-- HARD -->
+    <div class="skill-card-item" data-category="hard">
+  <img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML">
+  <p>HTML</p>
+</div>
+
+<div class="skill-card-item" data-category="hard">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+  <p>CSS</p>
+</div>
+
+    <div class="skill-card-item" data-category="hard">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png">
+      <p>JavaScript</p>
+    </div>
+
+    <div class="skill-card-item" data-category="hard">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919830.png">
+      <p>PHP</p>
+    </div>
+
+    <div class="skill-card-item" data-category="hard">
+  <img src="https://cdn.simpleicons.org/react/61DAFB" alt="React">
+  <p>React</p>
+</div>
+
+    <!-- TOOLS -->
+    <div class="skill-card-item" data-category="tools">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968700.png">
+      <p>Figma</p>
+    </div>
+
+    <div class="skill-card-item" data-category="tools">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png">
+      <p>GitHub</p>
+    </div>
+
+    <div class="skill-card-item" data-category="tools">
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind">
+  <p>Tailwind</p>
+</div>
+
+    <!-- SOFT -->
+    <div class="skill-card-item" data-category="soft">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+      <p>Teamwork</p>
+    </div>
+
+    <div class="skill-card-item" data-category="soft">
+      <img src="https://cdn-icons-png.flaticon.com/512/1828/1828919.png">
+      <p>Problem Solving</p>
+    </div>
+
+    <!-- LANGUAGE -->
+    <!-- ENGLISH -->
+<div class="skill-card-item" data-category="language">
+  <img src="https://flagcdn.com/us.svg" alt="English">
+  <p>English</p>
+</div>
+
+<!-- INDONESIA -->
+<div class="skill-card-item" data-category="language">
+  <img src="https://flagcdn.com/id.svg" alt="Indonesia">
+  <p>Indonesia</p>
+</div>
+
+<!-- KOREAN -->
+<div class="skill-card-item" data-category="language">
+  <img src="https://flagcdn.com/kr.svg" alt="Korean">
+  <p>Korean</p>
+</div>
+
+  </div>
 </section>
 
 <!-- PROJECTS -->
@@ -87,12 +211,51 @@ body { font-family: 'Inter', sans-serif; }
   </div>
 </section>
 
+<!-- MODAL PDF -->
+<div id="pdfModal" class="modal">
+  <div class="modal-box">
+
+    <!-- tombol close -->
+    <span id="closeModal">&times;</span>
+
+    <!-- tombol download -->
+    <a id="downloadPDF" target="_blank">Download</a>
+
+    <!-- PDF -->
+    <iframe id="pdfViewer"></iframe>
+
+  </div>
+</div>
+
 <!-- CONTACT -->
-<section id="contact" class="py-20 text-center fade">
-  <h2 class="text-2xl font-bold mb-8">Contact Me</h2>
+ <section id="contact" class="py-20 fade">
+  <h2 class="text-2xl font-bold text-center mb-10">Contact Me</h2>
 
-  <div class="flex justify-center gap-8 flex-wrap">
+  <div class="max-w-6xl mx-auto px-6">
 
+    <div class="contact-box">
+
+      <!-- LEFT -->
+      <div class="contact-left">
+
+        <h3 class="text-xl font-semibold mb-4">
+          Let's work together 🚀
+        </h3>
+
+        <p class="text-gray-400 mb-6">
+          Saya terbuka untuk kerja sama, freelance, atau project kolaborasi.
+          Jangan ragu untuk menghubungi saya.
+        </p>
+
+        <div class="contact-details">
+          <p>📩 Email: divaayufatmawati712@gmail.com</p>
+          <p>📍 Location: Indonesia</p>
+          <p>💼 Role: UI/UX Designer & Junior Web Dev</p>
+          <p>🌐 Availability: Open for Projects</p>
+        </div>
+
+      <!-- SOCIAL -->
+      <div class="flex justify-center gap-8 flex-wrap">
     <a href="https://wa.me/6285881690070" target="_blank">
       <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" class="w-10 hover:scale-110 transition">
     </a>
@@ -120,6 +283,20 @@ body { font-family: 'Inter', sans-serif; }
     <a href="https://linktr.ee/divaayu05" target="_blank">
       <img src="https://cdn.simpleicons.org/linktree/ffffff" class="w-10 hover:scale-110 transition">
     </a>
+  </div>
+
+    <!-- RIGHT -->
+      <form class="contact-right" onsubmit="sendMail(event)">
+
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="6" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+      </form>
+
+    </div>
 
   </div>
 </section>
@@ -129,70 +306,34 @@ body { font-family: 'Inter', sans-serif; }
 
   <div class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-10">
 
-    <!-- BRAND -->
     <div>
       <h2 class="text-lg font-bold mb-2">Diva Ayu Fatmawati</h2>
-      <p class="text-gray-400 text-sm leading-relaxed">
-        UI/UX Designer & Web Developer yang fokus pada desain modern,
-        clean, dan user-friendly.
+      <p class="text-gray-400 text-sm">
+        UI/UX Designer & Junior Web Developer yang fokus pada desain modern dan clean.
       </p>
     </div>
 
-    <!-- NAVIGATION -->
     <div>
       <h3 class="font-semibold mb-4">Navigation</h3>
       <ul class="space-y-2 text-sm text-gray-400">
         <li><a href="#about" class="footer-link">About</a></li>
+        <li><a href="#skills" class="footer-link">Skills</a></li>
         <li><a href="#projects" class="footer-link">Projects</a></li>
-        <li><a href="#certificates" class="footer-link">Certificates</a></li>
         <li><a href="#contact" class="footer-link">Contact</a></li>
       </ul>
     </div>
 
-    <!-- CONTACT + SOCIAL -->
     <div>
       <h3 class="font-semibold mb-4">Get in Touch</h3>
-
-      <!-- email -->
       <p class="text-gray-400 text-sm mb-4">
         📩 divaayufatmawati712@gmail.com
       </p>
-
-      <!-- social -->
-      <div class="flex gap-4">
-
-        <a href="https://wa.me/6285881690070" target="_blank" class="footer-icon">
-          <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" class="w-5">
-        </a>
-
-        <a href="https://instagram.com/divvv_a05" target="_blank" class="footer-icon">
-          <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" class="w-5">
-        </a>
-
-        <a href="https://tiktok.com/@wywknh" target="_blank" class="footer-icon">
-          <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" class="w-5">
-        </a>
-
-        <a href="https://github.com/username" target="_blank" class="footer-icon">
-          <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" class="w-5">
-        </a>
-
-        <a href="https://linkedin.com/in/username" target="_blank" class="footer-icon">
-          <img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" class="w-5">
-        </a>
-
-        <a href="https://linktr.ee/divaayu05" target="_blank" class="footer-icon">
-          <img src="https://cdn.simpleicons.org/linktree/ffffff" class="w-5">
-        </a>
-
-      </div>
     </div>
 
   </div>
 
-  <!-- bottom -->
   <div class="border-t border-white/10 text-center text-gray-500 text-sm py-4">
-    © 2026 Diva Ayu Fatmawati. All rights reserved.
+    © 2026 Diva Ayu Fatmawati
   </div>
 
 </footer>

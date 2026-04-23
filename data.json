@@ -1,14 +1,14 @@
 {
   "projects": [
     {
-      "title": "E-Commerce Flower",
-      "description": "Website toko bunga modern",
+      "title": "Galeri Prestasi",
+      "description": "Sebuah website yang menunjukan prestasi seorang siswi",
       "image": "images/olimpiade.jpg"
     },
     {
-      "title": "Dashboard Admin",
-      "description": "Dashboard modern dengan CRUD",
-      "image": "images/project2.jpg"
+      "title": "MoneyPath",
+      "description": "Website keuangan yang saya kembangkan bersama dengan tim saya",
+      "image": "images/moneypath.jpg"
     }
   ],
   "certificates": [
