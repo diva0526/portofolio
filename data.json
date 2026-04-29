@@ -1,14 +1,16 @@
 {
   "projects": [
     {
-      "title": "Galeri Prestasi",
-      "description": "Sebuah website yang menunjukan prestasi seorang siswi",
-      "image": "images/olimpiade.jpg"
+      "title": "Website Portfolio",
+      "image": "images/project1.jpg",
+      "desc": "Website portfolio pribadi",
+      "link": "https://portofolio-nadya-phi.vercel.app/"
     },
     {
       "title": "MoneyPath",
-      "description": "Website keuangan yang saya kembangkan bersama dengan tim saya",
-      "image": "images/moneypath.jpg"
+      "image": "images/project2.jpg",
+      "desc": "Website Tabungan & Investasi",
+      "link": "https://moneypath-7777.firebaseapp.com/"
     }
   ],
   "certificates": [
