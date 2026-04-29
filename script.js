@@ -9,16 +9,24 @@ fetch("data.json")
   /* ================= PROJECT ================= */
   data.projects.forEach(p => {
     projectList.innerHTML += `
-      <div class="card fade cursor-pointer"
-           onclick="${p.link ? `window.open('${p.link}', '_blank')` : ''}">
-        <img src="${p.image}">
+      
+      <a href="${p.link || '#'}" target="_blank" 
+         class="card fade block group">
+
+        <div class="overflow-hidden rounded-xl">
+          <img src="${p.image}" 
+               class="w-full h-48 object-cover transition duration-300 group-hover:scale-110">
+        </div>
+
         <div class="p-4">
           <h3 class="font-bold mb-1">${p.title}</h3>
           <p class="text-sm text-gray-400 mb-3">${p.description}</p>
 
           ${p.link ? `<span class="project-btn">View Project →</span>` : ``}
         </div>
-      </div>
+
+      </a>
+
     `;
   });
 
@@ -50,13 +58,18 @@ const downloadBtn = document.getElementById("downloadPDF");
 
 /* OPEN PDF */
 function openPDF(file){
-  modal.classList.add("show");
+  const isMobile = window.innerWidth <= 768;
 
-  // tampilkan PDF
-  pdfViewer.src = file + "#view=FitH";
+  if(isMobile){
+    // 📱 HP → buka langsung (biar ga kosong)
+    window.open(file, "_blank");
+  } else {
+    // 💻 Desktop → tetap pakai modal
+    modal.classList.add("show");
 
-  // link download
-  downloadBtn.href = file;
+    pdfViewer.src = file + "#view=FitH";
+    downloadBtn.href = file;
+  }
 }
 
 /* CLOSE MODAL */
