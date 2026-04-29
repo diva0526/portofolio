@@ -134,116 +134,145 @@ section {
 }
 
 /* ================= CONTACT ICON GLOW ================= */
-#contact img {
-  transition: 0.3s;
-  filter: drop-shadow(0 0 0 transparent);
-}
 
-#contact a:hover img {
-  transform: scale(1.15);
-  filter: drop-shadow(0 0 10px #a855f7);
-}
-
-/* CONTACT FULL BOX */
-.contact-box {
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 40px;
-
-  background: rgba(255,255,255,0.03);
-  padding: 40px;
-  border-radius: 20px;
-
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255,255,255,0.05);
-}
-
-/* LEFT */
-.contact-left {
-  border-right: 1px solid rgba(255,255,255,0.1);
-  padding-right: 20px;
-}
-
-/* RIGHT */
-.contact-right {
+/* rapihin social biar nggak turun berantakan */
+.contact-social {
   display: flex;
-  flex-direction: column;
-  gap: 15px;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
 }
 
-/* INPUT */
+.contact-social img {
+  width: 36px;
+}
+
+/* biar form full dan nggak sempit */
 .contact-right input,
 .contact-right textarea {
-  background: rgba(255,255,255,0.05);
-  border: none;
-  padding: 12px;
-  border-radius: 10px;
-  color: white;
-  outline: none;
+  width: 100%;
 }
 
-.contact-right input:focus,
-.contact-right textarea:focus {
-  border: 1px solid #8b5cf6;
+/* ================= CONTACT MOBILE ONLY (SAFE FIX) ================= */
+@media(max-width: 768px){
+
+  .contact-box {
+    grid-template-columns: 1fr; /* ubah ke 1 kolom */
+  }
+
+  .contact-left {
+    border-right: none; /* hapus garis samping */
+    border-bottom: 1px solid rgba(255,255,255,0.1); /* tetap ada garis */
+    padding-right: 0;
+    padding-bottom: 20px;
+  }
+
+  .contact-social {
+    justify-content: center; /* icon ke tengah */
+    flex-wrap: wrap;
+  }
+
+  .contact-right {
+    width: 100%;
+  }
+
 }
 
-/* BUTTON */
+/* ================= BUTTON FIX (BIAR GA POLOS DI HP) ================= */
+
+/* tombol utama */
 .contact-right button {
-  background: #8b5cf6;
+  background: #8b5cf6 !important;
+  color: white !important;
   padding: 12px;
   border-radius: 999px;
+  border: none;
   transition: 0.3s;
 }
 
+/* hover tetap ada */
 .contact-right button:hover {
   transform: scale(1.05);
   box-shadow: 0 0 15px rgba(168,85,247,0.6);
 }
 
-/* RESPONSIVE */
-@media(max-width: 768px){
-  .contact-box {
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 40px;
-  align-items: center; /* 🔥 ini kuncinya */
+/* klik (biar ada feedback) */
+.contact-right button:active {
+  transform: scale(0.97);
 }
 
-  .contact-left {
-    border-right: none;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
-    padding-bottom: 20px;
-  }
-}
+/* ================= TEXTAREA FIX (BIAR GA POLOS) ================= */
 
-.contact-details p {
-  font-size: 14px;
-  color: #d1d5db;
-  margin-bottom: 10px;
-}
-
-.contact-details span {
-  color: #8b5cf6;
-  font-weight: 500;
-}
-
-/* social */
-.contact-social {
-  display: flex;
-  gap: 12px;
-}
-
-/* icon */
-.contact-icon img {
-  width: 35px;
+.contact-right textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.05);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 12px;
+  resize: none;
   transition: 0.3s;
 }
 
-.contact-icon:hover img {
-  transform: scale(1.2);
-  filter: drop-shadow(0 0 10px #a855f7);
+/* placeholder biar ga abu terang banget */
+.contact-right textarea::placeholder {
+  color: #9ca3af;
 }
 
+/* focus effect */
+.contact-right textarea:focus {
+  border: 1px solid #8b5cf6;
+  box-shadow: 0 0 10px rgba(168,85,247,0.4);
+  outline: none;
+}
+
+/* ================= INPUT + TEXTAREA FIX ================= */
+
+.contact-right input,
+.contact-right textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.05) !important;
+  color: white !important;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 12px;
+  transition: 0.3s;
+  outline: none;
+}
+
+/* placeholder */
+.contact-right input::placeholder,
+.contact-right textarea::placeholder {
+  color: #9ca3af;
+}
+
+/* focus glow */
+.contact-right input:focus,
+.contact-right textarea:focus {
+  border: 1px solid #8b5cf6;
+  box-shadow: 0 0 10px rgba(168,85,247,0.4);
+}
+
+/* ================= SPACING FIX CONTACT ================= */
+
+/* kasih jarak antara sosmed & form */
+.contact-left .flex {
+  margin-bottom: 20px;
+}
+
+/* atau lebih spesifik (kalau mau lebih rapi lagi) */
+.contact-left a {
+  margin-bottom: 10px;
+}
+
+/* jarak atas form */
+.contact-right {
+  margin-top: 10px;
+}
+
+.contact-right {
+  margin-top: 20px;
+}
 
 /* ================= MODAL PREMIUM ================= */
 
